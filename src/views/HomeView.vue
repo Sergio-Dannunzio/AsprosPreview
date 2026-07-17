@@ -29,9 +29,16 @@
               {{ slide.title }}
             </h2>
 
-            <p class="mt-4 text-xl">
-              {{ slide.description }}
-            </p>
+            <ul class="mt-6 text-xl space-y-2 text-center">
+                <li
+                    v-for="(item, index) in slide.description"
+                    :key="index"
+                    class="flex items-center justify-center gap-2"
+                >
+                    <span>✓</span>
+                    {{ item }}
+                </li>
+            </ul>
 
             <button
               class="mt-8 rounded-lg bg-indigo-600 px-6 py-3 font-semibold hover:bg-indigo-700 transition"
@@ -42,6 +49,83 @@
         </div>
       </SwiperSlide>
     </Swiper>
+    <!-- FORMULARIO -->
+    <section class="py-16 bg-slate-100">
+
+      <div class="max-w-3xl mx-auto px-6">
+
+        <h2 class="text-3xl font-bold text-center text-slate-800">
+          Contactanos
+        </h2>
+
+
+        <form class="mt-8 bg-white shadow-lg rounded-xl p-8 space-y-5">
+
+          <div>
+            <label class="block text-sm font-medium">
+              Nombre
+            </label>
+
+            <input
+              type="text"
+              class="mt-1 w-full rounded-lg border p-3"
+              placeholder="Tu nombre"
+            />
+          </div>
+
+
+          <div>
+            <label class="block text-sm font-medium">
+              Email
+            </label>
+
+            <input
+              type="email"
+              class="mt-1 w-full rounded-lg border p-3"
+              placeholder="correo@email.com"
+            />
+          </div>
+
+
+          <div>
+            <label class="block text-sm font-medium">
+              Mensaje
+            </label>
+
+            <textarea
+              rows="5"
+              class="mt-1 w-full rounded-lg border p-3"
+              placeholder="Escribí tu consulta..."
+            ></textarea>
+          </div>
+
+
+          <button
+            type="submit"
+            class="w-full rounded-lg bg-indigo-600 py-3 text-white font-semibold hover:bg-indigo-700"
+          >
+            Enviar mensaje
+          </button>
+
+        </form>
+
+      </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-white py-8">
+
+      <div class="max-w-6xl mx-auto px-6 text-center">
+
+        <p>
+          © 2026 Aspros - Todos los derechos reservados
+        </p>
+
+      </div>
+
+    </footer>
   </main>
 </template>
 
@@ -60,22 +144,37 @@ import 'swiper/css/pagination'
 const slides = [
   {
     id: 1,
-    title: 'Nueva colección',
-    description: 'Hasta 30% OFF',
+    title: 'Predator',
+    description: [
+      "Más de 20 años de experiencia",
+      "Atención personalizada",
+      "Productos de alta calidad",
+      "Cobertura en toda la región"
+    ],
     image:
       maiz,
   },
   {
     id: 2,
-    title: 'Invierno 2026',
-    description: 'Llegaron nuevos productos',
+    title: 'Espartaco',
+    description: [
+      "Más de 20 años de experiencia",
+      "Atención personalizada",
+      "Productos de alta calidad",
+      "Cobertura en toda la región"
+    ],
     image:
       maiz2,
   },
   {
     id: 3,
-    title: 'Envíos a todo el país',
-    description: 'Comprá desde cualquier lugar',
+    title: 'Cromo',
+    description: [
+      "Más de 20 años de experiencia",
+      "Atención personalizada",
+      "Productos de alta calidad",
+      "Cobertura en toda la región"
+    ],
     image:
       maiz3,
   },
