@@ -63,7 +63,7 @@
 <script setup>
 import { computed, ref } from "vue";
 
-import mazorca from '@/assets/mazorca.jpg'
+import mazorcas from '@/assets/mazorca.jpg'
 
 
 const regions = [
@@ -84,19 +84,19 @@ const products = {
       id:1,
       name:"Producto Norte 1",
       description:"Descripción del producto",
-      image:mazorca
+      image:mazorcas
     },
     {
       id:2,
       name:"Producto Norte 2",
       description:"Descripción del producto",
-      image:mazorca
+      image:mazorcas
     },
     {
       id:3,
       name:"Producto Norte 3",
       description:"Descripción del producto",
-      image:mazorca
+      image:mazorcas
     }
   ],
 
@@ -113,7 +113,7 @@ regions.slice(1).forEach((region,index)=>{
     id:i+1,
     name:`Producto ${region} ${i+1}`,
     description:`Producto perteneciente a la región ${region}`,
-    image: mazorca
+    image: mazorcas
   }))
 });
 
